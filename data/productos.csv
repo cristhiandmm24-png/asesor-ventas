@@ -1,0 +1,33 @@
+ID_Producto;Nombre;Categoria;Precio_USD;Descripcion;Beneficios;Especificaciones_Tecnicas;Stock;Margen_Utilidad;Duracion_Implementacion
+1;CloudSync Enterprise;Cloud;35000;Plataforma integral de sincronización en la nube con seguridad de nivel empresarial;Reducción de costos operativos 40%;Escalable hasta 10000 usuarios;150;35%;30 días
+2;SecureGuard Pro;Seguridad;48000;Suite completa de ciberseguridad y protección de datos;Protección 99.9% contra amenazas;Cifrado AES-256;89;40%;7 días
+3;SalesForce Analytics;CRM;22500;Plataforma de CRM con análisis predictivo de ventas;Aumento de cierre de ventas 35%;IA integrada;200;42%;14 días
+4;LogisticsPro Track;Logística;42000;Sistema de rastreo y gestión de logística en tiempo real;Reducción de tiempos 45%;GPS y telemetría en vivo;76;38%;21 días
+5;InventoryHub Plus;Inventario;18000;Sistema de gestión de inventario automatizado;Minimizar pérdidas por 30%;Integración ERP;220;45%;10 días
+6;HRSystem Talent;RRHH;25500;Plataforma completa de gestión de recursos humanos;Ahorro en gestión administrativa 50%;Nómina integrada;145;41%;18 días
+7;DataWarehouse Advanced;Business Intelligence;65000;Almacén de datos empresarial con capacidades analíticas avanzadas;Decisiones basadas en datos reales;100+ conectores;45;38%;45 días
+8;PaymentGateway Secure;Finanzas;31000;Pasarela de pagos segura multi-moneda;Aceptar pagos globales;Compliance PCI-DSS;110;43%;5 días
+9;CustomerSuccess Portal;Customer Experience;19500;Portal de servicio al cliente con IA;Satisfacción del cliente +40%;Self-service 24/7;180;46%;12 días
+10;MarketingAutomation Pro;Marketing;28000;Plataforma de automatización de marketing;ROI en campañas +60%;Segmentación inteligente;130;39%;16 días
+11;ProjectManagement Cloud;Gestión de Proyectos;21000;Suite colaborativa para gestión de proyectos;Reducción de delays 35%;Integración con 50+ apps;160;44%;9 días
+12;ComplianceManager Suite;Cumplimiento;52000;Plataforma de gestión de compliance normativo;Auditorías automatizadas;Reportes en tiempo real;68;37%;25 días
+13;E-LearningPlatform Pro;Educación;15000;Plataforma de educación en línea con contenidos interactivos;Mejor retención de conocimiento;Gamificación integrada;250;48%;8 días
+14;EmailMarketing Plus;Marketing;8500;Plataforma de email marketing con IA predictiva;Aumentar aperturas 45%;A/B testing automático;400;50%;3 días
+15;DocumentManagement Smart;Gestión de Documentos;27500;Sistema de gestión de documentos con OCR y búsqueda inteligente;Encontrar documentos 10x más rápido;OCR multiidioma;125;42%;14 días
+16;APIManagement Platform;Integraciones;34000;Plataforma de gestión de APIs empresariales;Integración simplificada;Rate limiting y throttling;95;39%;20 días
+17;VideoConference Enterprise;Comunicación;12000;Plataforma de videoconferencia segura;Reuniones hasta 5000 participantes;Encriptación end-to-end;300;47%;2 días
+18;DatabaseOptimizer Pro;Base de Datos;38000;Herramienta de optimización y monitoreo de bases de datos;Mejorar performance 50%;Análisis predictivo;72;40%;11 días
+19;MobileApp Development;Desarrollo;55000;Suite completa de desarrollo de aplicaciones móviles;Reducir tiempo desarrollo 40%;Flutter y React Native;50;36%;60 días
+20;SupplyChain Vision;Cadena de Suministro;61000;Plataforma end-to-end de visibilidad de cadena de suministro;Visibilidad total de inventario;Predicción de demanda IA;62;37%;40 días
+21;QualityAssurance Automation;QA;24000;Plataforma de automatización de pruebas de calidad;Reducir bugs 70%;Compatible con DevOps;170;43%;12 días
+22;ContractManagement Suite;Legal;29000;Sistema de gestión de contratos inteligente;Reducir riesgos legales;Cláusulas predefinidas;115;41%;13 días
+23;AssetTracking IoT;IoT;36000;Sistema de rastreo de activos con tecnología IoT;Ubicación precisa de activos;Batería ultralarga;85;39%;19 días
+24;WarehouseManagement System;Logística;44000;Sistema completo de gestión de almacenes;Eficiencia logística +45%;Picking optimizado IA;70;38%;24 días
+25;ChatbotAssistant AI;Inteligencia Artificial;21500;Asistente virtual con inteligencia artificial avanzada;Atender 10x más consultas;Entrenamiento personalizado;145;44%;15 días
+26;BudgetPlanning Analytics;Finanzas;23000;Herramienta avanzada de presupuestación y análisis financiero;Forecasting preciso;Escenarios múltiples;135;42%;10 días
+27;TalentAcquisition AI;RRHH;32000;Plataforma de reclutamiento impulsada por IA;Reducir tiempo hiring 60%;Matching automático;90;40%;17 días
+28;SocialMediaManager Pro;Marketing;14500;Suite de gestión de redes sociales con análisis;Gestionar 10 redes simultáneamente;Publicación programada;180;46%;4 días
+29;BackupRecovery Enterprise;Backup;26000;Solución completa de backup y recuperación empresarial;Recuperación en minutos;RPO/RTO garantizado;140;43%;8 días
+30;EnvironmentalMonitoring IoT;Sostenibilidad;29500;Sistema de monitoreo ambiental con sensores IoT;Cumplimiento regulatorio;Dashboard en tiempo real;120;41%;18 días
+31;FraudDetection AI;Seguridad;47000;Plataforma de detección de fraude con machine learning;Detectar fraude con 95% precisión;Aprendizaje continuo;75;38%;22 días
+32;CustomReport Builder;Analytics;17000;Herramienta de construcción de reportes personalizados;Reportes sin programación;Dashboard visual;190;45%;6 días

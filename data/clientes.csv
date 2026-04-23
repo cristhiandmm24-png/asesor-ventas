@@ -1,0 +1,33 @@
+ID_Cliente;Nombre;Empresa;Cargo;Telefono;Email;Presupuesto_USD;Es_Decision_Maker;Necesidad_Principal;Urgencia_Dias;Lead_Score;Categoria;Fecha_Contacto;Industria
+1;Carlos Mendez;TechSolutions SPA;Gerente IT;+56912345678;carlos.mendez@techsolutions.cl;45000;Si;Modernizar infraestructura;7;92;CALIENTE;2026-04-15;Tecnología
+2;María García;Comercial Plus;Directora Comercial;+56923456789;maria.garcia@comercialplus.com;35000;Si;Aumentar ventas online;5;88;CALIENTE;2026-04-18;E-commerce
+3;Juan López;Industrial Dynamics;Jefe Operaciones;+56934567890;juan.lopez@industrialdyn.com;28000;No;Optimizar procesos;30;42;FRIO;2026-04-10;Manufactura
+4;Patricia Rojas;Banco Profesional;Asesora Financiera;+56945678901;patricia.rojas@bancoprofesional.cl;120000;Si;Solución de seguridad;3;95;CALIENTE;2026-04-20;Finanzas
+5;Roberto Silva;Logística Express;Gerente General;+56956789012;roberto.silva@logisticaexpress.mx;55000;Si;Rastreo de envíos;10;78;TIBIO;2026-04-17;Logística
+6;Fernanda López;Retail Group;Coordinadora de TI;+56967890123;fernanda.lopez@retailgroup.pe;32000;No;Sistema POS;45;35;FRIO;2026-04-05;Retail
+7;Andrés Pérez;Construcción Moderna;Administrador;+56978901234;andres.perez@construccionmod.com;60000;Si;Gestión de proyectos;8;82;CALIENTE;2026-04-19;Construcción
+8;Cecilia Martínez;Salud Integral;Directora de Calidad;+56989012345;cecilia.martinez@saludintegral.co;42000;Si;Compliance normativo;12;75;TIBIO;2026-04-16;Salud
+9;Eduardo Flores;Educación Plus;Rector;+56990123456;eduardo.flores@educacionplus.ve;25000;Si;Plataforma e-learning;20;58;TIBIO;2026-04-12;Educación
+10;Gabriela Torres;Agrícola del Sur;Gerente Administrativo;+56901234567;gabriela.torres@agricolasur.ar;48000;Si;Sistema de inventario;6;85;CALIENTE;2026-04-21;Agrícola
+11;Felipe Gutiérrez;Consultoría Empresarial;Socio;+56912345670;felipe.gutierrez@consultoraempr.uy;75000;Si;Business Intelligence;4;91;CALIENTE;2026-04-22;Consultoría
+12;Lorena Castillo;Energía Renovable;Jefe Proyectos;+56923456781;lorena.castillo@energiarenovable.bo;95000;No;Monitoreo ambiental;15;48;FRIO;2026-04-08;Energía
+13;Gustavo Herrera;Turismo Travel;Director Marketing;+56934567892;gustavo.herrera@turismotravel.ec;18000;No;CRM turístico;60;28;FRIO;2026-04-02;Turismo
+14;Beatriz Navarro;Textiles Export;Supervisora Logística;+56945678903;beatriz.navarro@textilesexport.gt;38000;Si;Aduanal digital;9;79;TIBIO;2026-04-18;Textiles
+15;Raúl Ortiz;Farmacéutica Nacional;Gerente Regulatorio;+56956789014;raul.ortiz@farmnacional.hn;68000;Si;Trazabilidad de medicamentos;2;97;CALIENTE;2026-04-23;Farmacéutica
+16;Sofía Reyes;Media Corporativa;Head de Tecnología;+56967890125;sofia.reyes@mediacorporativa.sb;52000;Si;Infraestructura cloud;7;86;CALIENTE;2026-04-20;Medios
+17;Marco Díaz;Seguros Latam;Jefe TI;+56978901236;marco.diaz@seguroslatam.cr;58000;No;Automatización;35;44;FRIO;2026-04-07;Seguros
+18;Valentina Soto;Bebidas Premium;Directora de Operaciones;+56989012347;valentina.soto@bebidaspremi.pa;72000;Si;Control de producción;11;72;TIBIO;2026-04-14;Bebidas
+19;Cristian Vargas;Minería Profesional;Superintendente;+56990123468;cristian.vargas@mineriaprof.hn;145000;Si;Seguridad y cumplimiento;1;99;CALIENTE;2026-04-24;Minería
+20;Diana Acosta;Hogar Digital;Gerente Ventas;+56901234569;diana.acosta@hogardigital.do;22000;Si;Plataforma marketplace;14;68;TIBIO;2026-04-13;E-commerce
+21;Óscar Molina;Transporte Urbano;Director General;+56912345671;oscar.molina@transporturbano.uy;81000;Si;GPS y telemetría;5;89;CALIENTE;2026-04-21;Transporte
+22;Helena Vega;Restaurante Cadena;Administrador General;+56923456782;helena.vega@restaurantcadena.py;15000;No;Sistema de reservas;90;18;FRIO;2026-03-28;Gastronomía
+23;Tomas Aguirre;Servicios Profesionales;Partner;+56934567893;tomas.aguirre@servprofesionales.co;98000;Si;Facturación electrónica;3;94;CALIENTE;2026-04-22;Servicios
+24;Roxana Espinoza;Inmobiliaria Capital;Gerente de TI;+56945678904;roxana.espinoza@inmobiliariacap.mx;47000;Si;Gestión de propiedades;8;77;TIBIO;2026-04-19;Inmobiliaria
+25;Sergio Montoya;Telecomunicaciones Net;Jefe de Sistemas;+56956789015;sergio.montoya@telecomnet.sv;63000;No;Integración de redes;40;39;FRIO;2026-04-06;Telecomunicaciones
+26;Julieta Cortés;Auditoría Financiera;Socio Director;+56967890126;julieta.cortes@auditoriafinan.ni;112000;Si;Automatización de auditoría;6;92;CALIENTE;2026-04-20;Finanzas
+27;Héctor Reyes;Recursos Humanos Plus;Gerente de Tecnología;+56978901237;hector.reyes@rhplus.bz;28000;Si;Software RRHH;16;65;TIBIO;2026-04-11;RRHH
+28;Iris Pacheco;Distribuciones del Centro;Jefa Logística;+56989012348;iris.pacheco@distribcentro.hn;41000;Si;Warehouse Management;9;73;TIBIO;2026-04-17;Logística
+29;Nicolás Fuentes;Consultoría Digital;CEO;+56990123469;nicolas.fuentes@consultdigital.pe;155000;Si;Transformación digital;2;98;CALIENTE;2026-04-23;Consultoría
+30;Alejandra Moreno;Capacitación Empresarial;Directora;+56901234570;alejandra.moreno@capacitempresa.do;19000;Si;Plataforma de cursos;22;56;TIBIO;2026-04-09;Educación
+31;Javier Campos;Seguros Complementarios;Gerente IT;+56912345672;javier.campos@seguroscompl.ar;49000;No;Sistema de reclamaciones;50;32;FRIO;2026-04-04;Seguros
+32;Marina González;Alimentos Naturales;Gerente Administrativo;+56923456783;marina.gonzalez@alimentosnatur.cl;31000;Si;Trazabilidad de productos;7;81;CALIENTE;2026-04-19;Alimentos
